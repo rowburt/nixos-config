@@ -17,6 +17,7 @@
       # Terminal utils
       btop
       curl
+      filen-cli
       gnupg
       gource
       jq
