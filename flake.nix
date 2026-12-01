@@ -48,7 +48,16 @@
         };
 
         modules = [
-          { nixpkgs.config.allowUnfree = true; }
+          {
+            nixpkgs.config = {
+              allowUnfree = true;
+
+              permittedInsecurePackages = [
+                "clion-2026.2.4.1"
+                "rider-2026.2.4"
+              ];
+            };
+          }
           ./host/configuration.nix
 
           inputs.home-manager.nixosModules.home-manager
