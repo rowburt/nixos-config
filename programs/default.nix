@@ -6,6 +6,7 @@
     ./alacritty.nix
     ./dconf.nix
     ./git.nix
+    ./mcsr.nix
     ./neovim
     ./nh.nix
     ./niri
