@@ -12,6 +12,9 @@
     package = pkgs.niri;
   };
 
+  # Copy Niri KDL config to home/.config/niri
+  xdg.configFile."niri/".source = ./config;
+
   services = {
     polkit-gnome.enable = true;
   };
