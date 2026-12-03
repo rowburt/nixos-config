@@ -11,7 +11,7 @@
     ./neovim
     ./nh.nix
     ./niri
-    ./noctalia.nix
+    ./noctalia
     ./tmux.nix
     ./zen-browser.nix
     ./zsh.nix

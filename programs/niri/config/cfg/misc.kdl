@@ -1,29 +1,29 @@
-    prefer-no-csd
+prefer-no-csd
 
-    environment {
-        ELECTRON_OZONE_PLATFORM_HINT "auto"
-        PROTON_ENABLE_WAYLAND "1"
-        QT_QPA_PLATFORM "wayland"
-        QT_QPA_PLATFORMTHEME "gtk3"
-        // QT_WAYLAND_DISABLE_WINDOWDECORATION "1"
-	      SDL_VIDEO_DRIVER "wayland"
-	      SDL_VIDEODRIVER "wayland"
-        XDG_CURRENT_DESKTOP "niri"
-        XDG_SESSION_TYPE "wayland"
-    }
+environment {
+  ELECTRON_OZONE_PLATFORM_HINT "auto"
+  PROTON_ENABLE_WAYLAND "1"
+  QT_QPA_PLATFORM "wayland"
+  QT_QPA_PLATFORMTHEME "gtk3"
+  // QT_WAYLAND_DISABLE_WINDOWDECORATION "1"
+  SDL_VIDEO_DRIVER "wayland"
+  SDL_VIDEODRIVER "wayland"
+  XDG_CURRENT_DESKTOP "niri"
+  XDG_SESSION_TYPE "wayland"
+}
 
-    cursor {
-        xcursor-theme "Adwaita"
-        xcursor-size 32
-	      hide-after-inactive-ms 60000
-    }
+cursor {
+  xcursor-theme "Adwaita"
+  xcursor-size 32
+  hide-after-inactive-ms 60000
+}
 
-    debug {
-        // Allows notification actions and window activation from Noctalia.
-        honor-xdg-activation-with-invalid-serial
-    }
+debug {
+  // Allows notification actions and window activation from Noctalia.
+  honor-xdg-activation-with-invalid-serial
+}
 
-    hotkey-overlay {
-       skip-at-startup
-       hide-not-bound
-    }
+hotkey-overlay {
+  skip-at-startup
+  hide-not-bound
+}
