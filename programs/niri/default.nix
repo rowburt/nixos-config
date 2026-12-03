@@ -3,9 +3,6 @@
 {
   imports = [
     niri.homeModules.niri
-
-    ./kanshi.nix
-    ./noctalia.nix
   ];
 
   programs.niri = {

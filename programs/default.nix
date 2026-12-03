@@ -6,10 +6,12 @@
     ./alacritty.nix
     ./dconf.nix
     ./git.nix
+    ./kanshi.nix
     ./mcsr.nix
     ./neovim
     ./nh.nix
     ./niri
+    ./noctalia.nix
     ./tmux.nix
     ./zen-browser.nix
     ./zsh.nix
