@@ -25,6 +25,7 @@
         enable = true;
         editor = false;
         memtest86.enable = true;
+        configurationLimit = 20;
       };
     };
   };
